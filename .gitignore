@@ -1,0 +1,16 @@
+# Dépendances
+node_modules/
+dist/
+dist-electron/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Variables d'environnement
+.env
+.env.local
